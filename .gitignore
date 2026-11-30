@@ -1,0 +1,7 @@
+# personal notes
+roadmap
+
+# notebook and data leftovers
+.ipynb_checkpoints/
+*.csv
+*.zip
