@@ -1,6 +1,6 @@
 # AI Learning
 
-My beginner practice in **Machine Learning** and **Deep Learning**.
+My beginner practice in **Machine Learning**, **Deep Learning** and **Generative AI**.
 
 I started from the basics and learnt one topic at a time, with a small project for each. The goal is to get hands-on with the fundamentals I need for the next part of my AI journey.
 
@@ -46,6 +46,8 @@ Python, pandas, scikit-learn, TensorFlow / Keras, Matplotlib, Seaborn and Google
 
 The datasets are downloaded by the notebooks, so they are not stored here.
 
-## Next
+## Generative AI
 
-Generative AI.
+| # | Project | What it does | Built with |
+|---|---|---|---|
+| 1 | [Resume screening](gen-ai/01-resume-screening/README.md) | Compares a resume with a job description | Python, Gemini API, FastAPI, Streamlit |

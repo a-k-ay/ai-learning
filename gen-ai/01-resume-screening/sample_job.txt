@@ -1,0 +1,5 @@
+Java Backend Developer
+
+We need a developer with 1 to 3 years of experience.
+Must have: Java, Spring Boot, SQL, REST APIs, Docker.
+Nice to have: Kafka.
