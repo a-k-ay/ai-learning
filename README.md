@@ -2,7 +2,7 @@
 
 My beginner practice in **Machine Learning**, **Deep Learning** and **Generative AI**.
 
-I started from the basics and learnt one topic at a time, with a small project for each. The goal is to get hands-on with the fundamentals I need for the next part of my AI journey.
+I'm learning AI from the basics, one topic at a time, with a small hands-on project for each.
 
 ## Projects
 
